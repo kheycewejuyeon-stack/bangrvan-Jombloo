@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Bang Rivan</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            /* Menggunakan gambar biru yang kamu unggah */
+            background-image: url('images.png'); 
+            background-color: #96CDEB; 
+            background-size: cover;
+            background-position: center;
+            font-family: 'Poppins', 'Arial', sans-serif;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* ----- ANIMASI EMOJI BACKGROUND ----- */
+        .emoji-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .emoji {
+            position: absolute;
+            font-size: 5rem;
+            opacity: 0.5;
+            animation: naikTurun 2s infinite ease-in-out alternate;
+        }
+
+        /* Posisi acak untuk emoji 😜 */
+        .e1 { top: 10%; left: 10%; animation-delay: 0s; }
+        .e2 { top: 70%; left: 15%; animation-delay: 0.5s; }
+        .e3 { top: 20%; left: 80%; animation-delay: 1s; }
+        .e4 { top: 75%; left: 75%; animation-delay: 1.5s; }
+        .e5 { top: 45%; left: 45%; animation-delay: 0.2s; }
+
+        @keyframes naikTurun {
+            0% { transform: translateY(0px) rotate(0deg); }
+            100% { transform: translateY(-50px) rotate(15deg); }
+        }
+
+        /* ----- KARTU UTAMA ----- */
+        .card {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 50px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            z-index: 1;
+            border: 5px solid #FF0000;
+            animation: pulse 2s infinite ease-in-out;
+        }
+
+        h1 {
+            color: #FF0000; /* Merah Terang */
+            text-transform: uppercase; /* KAPITAL */
+            font-size: 3rem;
+            margin: 0;
+            font-weight: 900;
+            letter-spacing: 2px;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1); }
+        }
+
+        /* ----- TOMBOL MUSIK ----- */
+        #playBtn {
+            margin-top: 30px;
+            padding: 15px 35px;
+            font-size: 1.2rem;
+            font-weight: bold;
